@@ -29,7 +29,6 @@ $posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <div class="flex justify-content-between align-items-center mb-4">
             <h1 class="h3 text-center">Dashboard Admin</h1>
             <a href="./create.php" class="btn btn-primary">Tambah Post</a>
-            <a href="./users/index.php" class="btn btn-primary">Kelola User</a>
         </div>
 
         <div class="card shadow">

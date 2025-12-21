@@ -7,7 +7,7 @@ if (!isset($_SESSION['admin'])) {
 
 include '../config.php';
 
-/* pastikan request POST */
+
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: dashboard.php');
     exit;
@@ -26,6 +26,6 @@ $sql = "UPDATE posts SET judul = ?, konten = ? WHERE id = ?";
 $stmt = $pdo->prepare($sql);
 $stmt->execute([$judul, $konten, $id]);
 
-/* kembali ke dashboard */
+
 header('Location: dashboard.php');
 exit;
